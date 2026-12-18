@@ -1,0 +1,31 @@
+# Editor / agent
+.cursor/
+.grok/
+*.code-workspace
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+
+# Blender / 3D work files (not needed for the live site)
+*.blend
+*.blend1
+models/backup-urban-twin/
+models/compare/
+models/inspect/
+models/city-pack-lite.glb
+models/low-poly-city-small.glb
+models/urban-twin.glb
+models/urban-twin.blend
+models/urban-twin.blend1
+
+# Internal docs and build tooling
+ECOTWINAI-WEBSITE-PROMPT.md
+rules.md
+scripts/
+
+# OS / junk
+Thumbs.db
+Desktop.ini
+.DS_Store
