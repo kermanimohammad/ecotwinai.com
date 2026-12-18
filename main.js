@@ -5,7 +5,7 @@
   var header = document.querySelector("[data-header]");
   var toggle = document.querySelector("[data-nav-toggle]");
   var nav = document.querySelector("[data-nav]");
-  var hero = document.querySelector(".hero");
+  var hero = document.querySelector(".hero-3d") || document.querySelector(".hero");
 
   function setNav(open) {
     if (!nav || !toggle) return;
@@ -14,17 +14,27 @@
     toggle.textContent = open ? "Close" : "Menu";
   }
 
+  var scrollQueued = false;
   function onScroll() {
     if (!header) return;
     var y = window.scrollY || 0;
     header.classList.toggle("is-condensed", y > 8);
     if (header.classList.contains("is-overlay") && hero) {
-      header.classList.toggle("is-solid", y > hero.offsetHeight - 72);
+      header.classList.toggle("is-solid", y > 40);
     }
   }
 
+  function queueScroll() {
+    if (scrollQueued) return;
+    scrollQueued = true;
+    requestAnimationFrame(function () {
+      scrollQueued = false;
+      onScroll();
+    });
+  }
+
   onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("scroll", queueScroll, { passive: true });
   window.addEventListener("resize", onScroll);
 
   if (toggle && nav) {
@@ -171,5 +181,23 @@
           submitButton.disabled = false;
         });
     });
+  }
+
+  var heroCanvas = document.querySelector("[data-hero-canvas]");
+  if (heroCanvas) {
+    var loadHeroScene = function () {
+      import("./scene.js?v=palette1").catch(function () {
+        var status = document.querySelector("[data-scene-status]");
+        if (!status) return;
+        status.hidden = false;
+        status.textContent = "3D preview unavailable";
+      });
+    };
+
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(loadHeroScene, { timeout: 1600 });
+    } else {
+      window.addEventListener("load", loadHeroScene);
+    }
   }
 })();

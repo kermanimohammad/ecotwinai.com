@@ -4,28 +4,37 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>EcoTwin AI — Urban Design &amp; Energy Simulation</title>
-    <meta name="description" content="EcoTwin AI builds Eco Digital Twin Sandbox, a browser workspace where architects and planners model cities in 3D, assign surface properties, and prepare urban energy and microclimate studies.">
+    <meta name="description" content="Subscribe to Eco Digital Twin Sandbox: model cities in 3D, import map buildings, assign surfaces, and export project files. Watch the tutorials, create an account, and choose a plan.">
     <link rel="canonical" href="https://ecotwinai.com/">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#e5f4fc">
+    <meta name="theme-color" content="#1a3144">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="EcoTwin AI">
     <meta property="og:title" content="EcoTwin AI — Urban Design &amp; Energy Simulation">
     <meta property="og:description" content="Model buildings and landscapes in 3D, assign real surface properties, and prepare for microclimate and energy analysis. Open Eco Digital Twin Sandbox.">
     <meta property="og:url" content="https://ecotwinai.com/">
-    <meta property="og:image" content="https://ecotwinai.com/images/hero-neighborhood.jpg">
-    <meta property="og:image:alt" content="Daylight view of a mixed neighborhood with tree-lined streets, low and mid-rise buildings, and a small park.">
+    <meta property="og:image" content="https://ecotwinai.com/images/massing-studio.jpg">
+    <meta property="og:image:alt" content="Stylized urban digital twin city block with buildings, trees, and streets.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="EcoTwin AI — Urban Design &amp; Energy Simulation">
     <meta name="twitter:description" content="A browser sandbox for sustainable urban design, from early massing to performance-ready digital twins.">
-    <meta name="twitter:image" content="https://ecotwinai.com/images/hero-neighborhood.jpg">
-    <meta name="twitter:image:alt" content="Daylight view of a mixed neighborhood with tree-lined streets, low and mid-rise buildings, and a small park.">
+    <meta name="twitter:image" content="https://ecotwinai.com/images/massing-studio.jpg">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" sizes="180x180">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..650&family=Outfit:wght@400..600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=palette2">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -37,8 +46,11 @@
             "url": "https://ecotwinai.com/",
             "email": "support@ecotwinai.com",
             "description": "EcoTwin AI builds software for urban design and energy simulation. The product is Eco Digital Twin Sandbox, a browser workspace for architects, planners, and engineers.",
-            "logo": "https://ecotwinai.com/favicon.svg",
-            "sameAs": ["https://www.youtube.com/@EcoTwinAI"]
+            "logo": "https://ecotwinai.com/images/logo-mark.svg",
+            "sameAs": [
+              "https://www.youtube.com/@EcoTwinAI",
+              "https://www.linkedin.com/company/102113563"
+            ]
           },
           {
             "@type": "WebSite",
@@ -64,69 +76,6 @@
               { "@type": "Offer", "name": "Quarterly", "price": "100", "priceCurrency": "USD", "url": "https://app.ecotwinai.com/auth/subscribe.html" },
               { "@type": "Offer", "name": "Yearly", "price": "350", "priceCurrency": "USD", "url": "https://app.ecotwinai.com/auth/subscribe.html" }
             ]
-          },
-          {
-            "@type": "FAQPage",
-            "@id": "https://ecotwinai.com/#faq",
-            "url": "https://ecotwinai.com/#questions",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is EcoTwin AI?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "EcoTwin AI is a company that builds software for urban design and energy simulation. It helps architects, planners, and engineers shape more sustainable cities, from early massing to performance-ready digital twins."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What is Eco Digital Twin Sandbox?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Eco Digital Twin Sandbox is EcoTwin AI's browser-based 3D workspace at https://app.ecotwinai.com. Users design and edit buildings and landscapes, assign surface and material properties, import map context, and prepare project files for analysis."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Who is it for?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Architects, urban planners, energy and sustainability consultants, researchers, municipalities, and engineering teams working on buildings and neighborhoods."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What works in the app today?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "You can model in 3D, assign surface types and layers, bring buildings in from OpenStreetMap and Overture through Map Bridge, and save or export .CDT, .ecofile, STL, OBJ, GLB, FBX, and GeoJSON. Accounts, sign-in, and Stripe subscriptions are live. Save and Export need an active plan."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Can I run microclimate or building energy simulation now?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Not as a general release. PALM microclimate, EnergyPlus building energy, in-scene results, and scenario comparison are in the stack and rolling out. The Simulation menu is not yet available to every user."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How do I contact EcoTwin AI?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Use the contact form at https://ecotwinai.com/#contact. It asks for your email and a message and delivers them to EcoTwin AI. You can also write to support@ecotwinai.com."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How much does a subscription cost?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Individual plans, in US dollars, are weekly 10, monthly 35, quarterly 100, and yearly 350. Billing happens in the app through Stripe Checkout. This site does not take payment."
-                }
-              }
-            ]
           }
         ]
       }
@@ -134,313 +83,161 @@
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
-    <header class="site-header" data-header>
+    <header class="site-header is-overlay" data-header>
       <div class="bar">
         <a class="logo" href="#top">
-          <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
-            <path d="M4 19.2 13 14.4 13 23.2 4 28Z" fill="#8d6a45"/>
-            <path d="M13 14.4 23 19.4 23 28.2 13 23.2Z" fill="#c9aa7a"/>
-            <path d="M7 13.2 16 8.2 26 13.6 17 18.6Z" fill="currentColor"/>
+          <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="43.5" fill="none" stroke="#1c733c" stroke-width="6.5"/>
+            <circle cx="35.5" cy="29.5" r="8.6" fill="#1c733c"/>
+            <circle cx="64.5" cy="29.5" r="8.6" fill="#1c733c"/>
+            <path fill="#1c733c" d="M35.5 38.8C27 39.5 23.2 44.5 22.6 52C21.8 62 24.5 72 29.8 80C32.8 84.5 37.5 87.5 43.5 88.8C45.5 86 46.5 81.5 47 76.5C47.8 67.5 47 57 44.5 48.5C42.8 42.5 39.2 39.2 35.5 38.8Z"/>
+            <path fill="#1c733c" d="M64.5 38.8C73 39.5 76.8 44.5 77.4 52C78.2 62 75.5 72 70.2 80C67.2 84.5 62.5 87.5 56.5 88.8C54.5 86 53.5 81.5 53 76.5C52.2 67.5 53 57 55.5 48.5C57.2 42.5 60.8 39.2 64.5 38.8Z"/>
+            <path fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" d="M35.8 45C35.2 56 37 69 40.5 83"/>
+            <path fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" d="M64.2 45C64.8 56 63 69 59.5 83"/>
           </svg>
           <span>EcoTwin <span class="logo-ai">AI</span></span>
         </a>
-        <a class="btn btn-primary header-cta" href="https://app.ecotwinai.com">Open Sandbox</a>
-        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
         <nav class="site-nav" id="site-nav" data-nav aria-label="Primary">
-          <a class="nav-link" href="#purpose">Purpose</a>
-          <a class="nav-link" href="#product">Product</a>
-          <a class="nav-link" href="#capabilities">Capabilities</a>
-          <a class="nav-link" href="#roadmap">Roadmap</a>
-          <a class="nav-link" href="#pricing">Pricing</a>
-          <a class="nav-link" href="#questions">Questions</a>
+          <a class="nav-link" href="#tools">Tools</a>
+          <a class="nav-link" href="#videos">Videos</a>
+          <a class="nav-link" href="#pricing">Membership</a>
+          <a class="nav-link" href="#partners">Partners</a>
           <a class="nav-link" href="#contact">Contact</a>
           <a class="nav-link" href="https://app.ecotwinai.com/auth/login.html">Sign in</a>
-          <a class="btn btn-primary" href="https://app.ecotwinai.com">Open Sandbox</a>
+          <a class="btn btn-primary" href="https://app.ecotwinai.com/auth/subscribe.html">Subscribe</a>
         </nav>
+        <a class="btn btn-primary header-cta" href="https://app.ecotwinai.com/auth/subscribe.html">Subscribe</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
       </div>
     </header>
 
     <main id="content">
-      <section class="hero" id="top">
-        <div class="wrap hero-layout">
-          <div class="hero-copy">
-            <p class="eyebrow">EcoTwin AI · Urban design and energy simulation</p>
-            <h1>
-              <span class="line">Design cities.</span>
-              <span class="line">Simulate performance.</span>
-              <span class="line">In one browser.</span>
-            </h1>
-            <p class="lede">EcoTwin AI builds Eco Digital Twin Sandbox, a browser workspace for architects, planners, and engineers. Model buildings and landscapes in 3D, assign real surface properties, and prepare for industry-grade microclimate and energy analysis.</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="https://app.ecotwinai.com">Open Sandbox <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-              <a class="btn btn-ink" href="https://www.youtube.com/@EcoTwinAI" target="_blank" rel="noopener noreferrer">Watch tutorials<span class="sr-only"> (opens in a new tab)</span></a>
-            </div>
+      <section class="hero-3d" id="top">
+        <div class="hero-stage" aria-hidden="true">
+          <canvas data-hero-canvas></canvas>
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="hero-brand">EcoTwin <span>AI</span></p>
+          <h1>Subscribe and use the urban design tools in your browser.</h1>
+          <p class="lede">A membership gives you Eco Digital Twin Sandbox: 3D modeling, Map Bridge, surface catalogs, and project export. Save and Export stay with an active plan.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://app.ecotwinai.com/auth/subscribe.html">Subscribe <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <a class="btn btn-ink" href="https://app.ecotwinai.com/auth/register.html">Create account</a>
+            <a class="btn btn-ink" href="https://www.youtube.com/@EcoTwinAI" target="_blank" rel="noopener noreferrer">Watch videos<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
-          <figure class="hero-photo">
-            <img src="images/hero-neighborhood.jpg" width="1280" height="720" fetchpriority="high" decoding="async" alt="Daylight view of a mixed neighborhood with tree-lined streets, low and mid-rise buildings, and a small park.">
-          </figure>
+        </div>
+        <div class="hero-tools">
+          <p class="scene-status" data-scene-status hidden>Loading digital twin…</p>
         </div>
       </section>
 
-      <section class="section" id="purpose">
-        <div class="wrap split">
-          <div data-reveal>
-            <p class="eyebrow">Purpose</p>
-            <h2>From early massing to a performance-ready twin.</h2>
-            <p class="lede">EcoTwin AI is a specialized company focused on software for urban design and energy simulation. We build tools that help architects, planners, and engineers shape more sustainable cities — from early massing to performance-ready digital twins.</p>
-            <p class="audience">For architects, urban planners, energy and sustainability consultants, researchers, municipalities, and engineering teams working on buildings and neighborhoods.</p>
-          </div>
-          <figure class="figure" data-reveal>
-            <img src="images/street-canopy.jpg" width="1152" height="864" alt="A sunny city street shaded by trees, with buildings in stone, terracotta, and pale green." loading="lazy" decoding="async">
-            <figcaption>Shade, streets, and the spaces between buildings are part of the design problem.</figcaption>
-          </figure>
-        </div>
+      <section class="section section-tools" id="tools">
         <div class="wrap">
-          <ul class="diffs">
-            <li data-reveal style="--d:0.05s">
-              <h3>End-to-end urban twin</h3>
-              <p>Design and edit in one workspace. Analysis joins that same model as simulation rolls out.</p>
+          <div data-reveal>
+            <p class="eyebrow">What membership includes</p>
+            <h2>The tools you use after you join.</h2>
+            <p class="lede">Open the sandbox, then subscribe to keep Save and Export. These are the working tools in the app today.</p>
+          </div>
+          <ul class="tool-grid">
+            <li class="tool-item" data-reveal>
+              <div class="tool-visual">
+                <img src="images/tools/modeling.jpg?v=2" alt="" width="1200" height="675" loading="lazy" decoding="async">
+              </div>
+              <h3>3D modeling</h3>
+              <p>Draw buildings, trees, furniture, and terrain. Move, rotate, scale, measure, and undo in the scene.</p>
             </li>
-            <li data-reveal style="--d:0.1s">
-              <h3>Built for practitioners</h3>
-              <p>Intuitive 3D editing for project work, not a pipeline that only a research script can drive.</p>
+            <li class="tool-item" data-reveal>
+              <div class="tool-visual">
+                <img src="images/tools/map-bridge.jpg?v=2" alt="" width="1200" height="800" loading="lazy" decoding="async">
+              </div>
+              <h3>Map Bridge</h3>
+              <p>Pick a place on the map and load OpenStreetMap and Overture buildings, with heights where the sources provide them.</p>
             </li>
-            <li data-reveal style="--d:0.15s">
-              <h3>Physics-ready pipeline</h3>
-              <p>Surface types, layers, and project packages prepared for industry-grade engines.</p>
+            <li class="tool-item" data-reveal>
+              <div class="tool-visual">
+                <img src="images/tools/surfaces.jpg?v=2" alt="" width="1200" height="800" loading="lazy" decoding="async">
+              </div>
+              <h3>Surface Types</h3>
+              <p>Assign plants, soils, water, roads, buildings, PV parameters, and carbon factors to the model.</p>
             </li>
-            <li data-reveal style="--d:0.2s">
-              <h3>Web-first delivery</h3>
-              <p>Open the workspace in a browser. No heavy local install to get a model started.</p>
+            <li class="tool-item" data-reveal>
+              <div class="tool-visual">
+                <img src="images/tools/export.jpg?v=2" alt="" width="1200" height="800" loading="lazy" decoding="async">
+              </div>
+              <h3>Project export</h3>
+              <p>Save a .CDT project, write .ecofile, and export STL, OBJ, GLB, or FBX. Import GeoJSON and common meshes.</p>
+            </li>
+            <li class="tool-item" data-reveal>
+              <div class="tool-visual">
+                <img src="images/tools/account.jpg?v=3" alt="" width="1344" height="756" loading="lazy" decoding="async">
+              </div>
+              <h3>Your account</h3>
+              <p>Create an account with email. Google and Microsoft sign-in are available when configured. Guest mode lets you try the workspace.</p>
+            </li>
+            <li class="tool-item" data-reveal>
+              <div class="tool-visual tool-visual-sim">
+                <img src="images/tools/simulation.jpg?v=3" alt="" width="1344" height="756" loading="lazy" decoding="async">
+              </div>
+              <h3>Coming to members</h3>
+              <p>PALM microclimate and EnergyPlus runs are rolling out for subscribers. The Simulation menu opens when those runs are ready for general use.</p>
             </li>
           </ul>
-        </div>
-      </section>
-
-      <section class="section tint-sage" id="product">
-        <div class="wrap split">
-          <div data-reveal>
-            <p class="eyebrow">Product</p>
-            <h2>Eco Digital Twin Sandbox</h2>
-            <p class="lede">The sandbox brings urban modeling into a single browser-based workspace. Design and edit the built environment in 3D, assign surface and material properties, and prepare models for rigorous analysis — without chaining together disconnected desktop tools.</p>
-            <p class="product-cta"><a class="btn btn-primary" href="https://app.ecotwinai.com">Launch Sandbox <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></p>
-          </div>
-          <figure class="figure" data-reveal>
-            <img src="images/massing-model.jpg" width="1152" height="864" alt="A colorful architectural massing model of a city block, with blocks in sand, sage, and blue on a light table." loading="lazy" decoding="async">
-            <figcaption>Early massing, studied as a model you can edit in the browser.</figcaption>
-          </figure>
-        </div>
-        <div class="wrap">
-          <ol class="pipeline" data-reveal>
-            <li>
-              <span class="idx">01</span>
-              <h3>Model</h3>
-              <p>Massing, landscape, and map context in a live 3D scene.</p>
-            </li>
-            <li>
-              <span class="idx">02</span>
-              <h3>Assign</h3>
-              <p>Surface types, layers, and material properties the analysis can read.</p>
-            </li>
-            <li>
-              <span class="idx">03</span>
-              <h3>Prepare</h3>
-              <p>CDT and EcoFile packages, ready for the simulations now rolling out.</p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="section" id="capabilities" style="padding-top: 0">
-        <div class="wrap">
-          <div data-reveal>
-            <p class="eyebrow">Capabilities</p>
-            <h2>What the sandbox does today.</h2>
-            <p class="lede">This is the live workspace at app.ecotwinai.com. In-app simulation runs are not open to every user yet — those are under Roadmap.</p>
-          </div>
-          <div class="pair" data-reveal>
-            <figure class="figure">
-              <img src="images/city-blocks.jpg" width="1152" height="864" alt="Overhead view of city blocks, streets, courtyards, and small parks in daylight." loading="lazy" decoding="async">
-              <figcaption>Map Bridge loads a real place: buildings from OpenStreetMap and Overture, with heights where those sources provide them.</figcaption>
-            </figure>
-            <figure class="figure">
-              <img src="images/building-surfaces.jpg" width="1152" height="864" alt="Close view of brick, timber, glass, stone, and a planted roof edge in daylight." loading="lazy" decoding="async">
-              <figcaption>Surface types cover plants, soils, water, roads, buildings, optical materials, and more.</figcaption>
-            </figure>
-          </div>
-          <div class="cap-list">
-            <article class="cap" data-reveal>
-              <p class="cap-label">01 — Model</p>
-              <div>
-                <h3>Model the built environment</h3>
-                <p>A real-time 3D scene with a grid, lighting, soft shadows, and camera controls. Draw rectangles, circles, polygons, linear paths, and spheres. Add buildings — including generators and merge — plus trees, furniture, and terrain. Select, move, rotate, scale, and duplicate, with undo and redo. Edit meshes, snap to vertices, and measure, with an object list and properties panel beside the model.</p>
-              </div>
-            </article>
-            <article class="cap" data-reveal>
-              <p class="cap-label">02 — Surfaces</p>
-              <div>
-                <h3>Assign surfaces analysis can use</h3>
-                <p>The Types manager holds catalogs for plants, soils, water, roads, buildings, optical materials, carbon emission factors, PV parameters, and generic surfaces, aligned with CDT-UBEM-style data packages. Stack surface layers and assign materials so the twin is prepared for simulation, not only for a picture.</p>
-              </div>
-            </article>
-            <article class="cap" data-reveal>
-              <p class="cap-label">03 — Map</p>
-              <div>
-                <h3>Start from a real place</h3>
-                <p>Map Bridge lets you pick an area and load urban features into the scene. The default path brings buildings from OpenStreetMap and Overture, with heights where those sources provide them. Models can store georeferencing, and GeoJSON can be imported.</p>
-              </div>
-            </article>
-            <article class="cap" data-reveal>
-              <p class="cap-label">04 — Files</p>
-              <div>
-                <h3>Keep the formats projects already use</h3>
-                <p>.CDT (CityDigTwin) is the primary project package. .ecofile carries the scene and settings for simulation pipelines. Export meshes, or bring existing geometry and catalogs in.</p>
-                <ul class="formats">
-                  <li>.CDT</li>
-                  <li>.ecofile</li>
-                  <li>STL</li>
-                  <li>OBJ</li>
-                  <li>GLB</li>
-                  <li>FBX</li>
-                  <li>GeoJSON</li>
-                </ul>
-              </div>
-            </article>
-            <article class="cap" data-reveal>
-              <p class="cap-label">05 — Access</p>
-              <div>
-                <h3>Accounts and subscriptions</h3>
-                <p>Register and sign in with email and password. Google and Microsoft sign-in are available when they are configured, along with password reset and email verification. Where guest mode is turned on, you can look around before subscribing. Plans run through Stripe Checkout. An active subscription keeps Save and Export available. Card details stay with Stripe, not on EcoTwin servers.</p>
-              </div>
-            </article>
+          <div class="price-actions" data-reveal>
+            <a class="btn btn-primary" href="https://app.ecotwinai.com/auth/subscribe.html">Subscribe to use these tools</a>
+            <a class="btn btn-ink" href="https://app.ecotwinai.com">Open Sandbox</a>
           </div>
         </div>
       </section>
 
-      <section class="section method" id="method">
-        <div class="wrap">
-          <div data-reveal>
-            <p class="eyebrow">How it works</p>
-            <h2>Three steps from a block to a decision.</h2>
-            <p class="lede">Model and surface assignment are in the app now. The third step is the simulation release currently rolling out.</p>
+      <section class="section tint-sky" id="videos">
+        <div class="wrap video-band" data-reveal>
+          <div>
+            <p class="eyebrow">Tutorials</p>
+            <h2>Watch the videos, then start a project.</h2>
+            <p class="lede">The EcoTwin AI channel shows the workspace, the modeling tools, and how a project moves from the map into the scene.</p>
           </div>
-          <div class="steps" data-steps>
-            <div class="steps-rail" aria-hidden="true"><span class="steps-fill" data-steps-fill></span></div>
-            <ol class="step-list">
-              <li data-step>
-                <p class="step-kicker">Step 1 · Available</p>
-                <h3>Model in the browser</h3>
-                <p>Draw the neighborhood, or pull buildings in from the map. Edit the massing until the scheme is the one you mean to test.</p>
-              </li>
-              <li data-step>
-                <p class="step-kicker">Step 2 · Available</p>
-                <h3>Assign surfaces</h3>
-                <p>Give roofs, walls, ground, and landscape the properties an energy or microclimate study expects. Export a CDT or EcoFile when the model is ready.</p>
-              </li>
-              <li data-step>
-                <p class="step-kicker">Step 3 · Rolling out</p>
-                <h3>Simulate and decide</h3>
-                <p>PALM microclimate and EnergyPlus runs, with results back in the scene, so a design change can be judged on performance. The Simulation menu is opening for subscribers shortly. It is not yet available to every user.</p>
-              </li>
-            </ol>
-          </div>
+          <a class="btn btn-primary" href="https://www.youtube.com/@EcoTwinAI" target="_blank" rel="noopener noreferrer">Watch videos on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
         </div>
       </section>
 
-      <section class="section band" id="roadmap">
-        <div class="wrap split">
-          <div data-reveal>
-            <p class="eyebrow">Coming soon</p>
-            <h2>Already in the stack. Rolling out to the workspace.</h2>
-            <p class="lede">Capabilities already in our stack, rolling out to users shortly: PALM microclimate, EnergyPlus building energy, in-scene results, scenario comparison, and expanded carbon workflows.</p>
-          </div>
-          <figure class="figure" data-reveal>
-            <img src="images/sunlit-court.jpg" width="1152" height="864" alt="A sunny urban courtyard with a tree, pale paving, and buildings catching both sun and shade." loading="lazy" decoding="async">
-            <figcaption>Microclimate studies, still rolling out, look at heat, wind, and comfort in places like this.</figcaption>
-          </figure>
-        </div>
-        <div class="wrap">
-          <ol class="roadmap">
-            <li data-reveal>
-              <span class="num">01</span>
-              <div>
-                <h3>Urban microclimate</h3>
-                <p>PALM-based simulation from the twin, for the heat and wind of streets, courts, and roofscapes.</p>
-              </div>
-            </li>
-            <li data-reveal>
-              <span class="num">02</span>
-              <div>
-                <h3>Building energy</h3>
-                <p>EnergyPlus on the same model — from scene buildings, or from an uploaded IDF and weather file.</p>
-              </div>
-            </li>
-            <li data-reveal>
-              <span class="num">03</span>
-              <div>
-                <h3>Results in the scene</h3>
-                <p>Read performance back on the model you edited, instead of in a separate viewer.</p>
-              </div>
-            </li>
-            <li data-reveal>
-              <span class="num">04</span>
-              <div>
-                <h3>Scenario comparison</h3>
-                <p>Hold design alternatives next to each other and see which one performs.</p>
-              </div>
-            </li>
-            <li data-reveal>
-              <span class="num">05</span>
-              <div>
-                <h3>Carbon and surface workflows</h3>
-                <p>A wider path from surface properties and emission factors into the decisions those numbers are for.</p>
-              </div>
-            </li>
-            <li data-reveal>
-              <span class="num">06</span>
-              <div>
-                <h3>Simulation menu for subscribers</h3>
-                <p>Public enablement of the in-app Simulation menu once the runs are ready for general use.</p>
-              </div>
-            </li>
-          </ol>
-          <div class="ahead" data-reveal>
-            <h3>Further ahead</h3>
-            <p>On the roadmap, not in the product today.</p>
-            <ul>
-              <li>Cloud collaboration and shared projects.</li>
-              <li>Deeper city-scale GIS workflows, building on Map Bridge.</li>
-              <li>Enterprise and team plans, beyond the individual subscriptions available now.</li>
-              <li>More tutorials and practitioner case studies.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="pricing">
+      <section class="section section-pricing" id="pricing">
         <div class="wrap">
           <div data-reveal>
-            <p class="eyebrow">Pricing</p>
-            <h2>Individual plans, billed in the app.</h2>
-            <p class="lede">Nothing is sold on this website. Subscriptions use Stripe Checkout inside Eco Digital Twin Sandbox. These are the individual prices available today, in USD.</p>
+            <p class="eyebrow">Membership</p>
+            <h2>Pick a plan and keep the tools.</h2>
+            <p class="lede">Create an account, choose a plan, and subscribe in the app. Prices are in USD. Payment stays in Stripe Checkout.</p>
           </div>
           <ul class="plans" data-reveal>
-            <li>
+            <li class="plan-item">
+              <div class="plan-visual">
+                <img src="images/plans/weekly.jpg?v=2" alt="" width="880" height="496" loading="lazy" decoding="async">
+              </div>
               <h3>Weekly</h3>
               <p class="price"><strong>$10</strong> <span>USD</span></p>
               <p>Billed weekly</p>
             </li>
-            <li>
+            <li class="plan-item">
+              <div class="plan-visual">
+                <img src="images/plans/monthly.jpg?v=2" alt="" width="880" height="496" loading="lazy" decoding="async">
+              </div>
               <h3>Monthly</h3>
               <p class="price"><strong>$35</strong> <span>USD</span></p>
               <p>Billed monthly</p>
             </li>
-            <li>
+            <li class="plan-item">
+              <div class="plan-visual">
+                <img src="images/plans/quarterly.jpg?v=2" alt="" width="880" height="496" loading="lazy" decoding="async">
+              </div>
               <h3>Quarterly</h3>
               <p class="price"><strong>$100</strong> <span>USD</span></p>
               <p>Billed quarterly</p>
             </li>
-            <li>
+            <li class="plan-item plan-item-featured">
+              <p class="plan-badge">Best value</p>
+              <div class="plan-visual">
+                <img src="images/plans/yearly.jpg?v=2" alt="" width="880" height="496" loading="lazy" decoding="async">
+              </div>
               <h3>Yearly</h3>
               <p class="price"><strong>$350</strong> <span>USD</span></p>
               <p>Billed yearly</p>
@@ -450,55 +247,49 @@
             <a class="btn btn-primary" href="https://app.ecotwinai.com/auth/subscribe.html">Subscribe in the app</a>
             <a class="btn btn-ink" href="https://app.ecotwinai.com/auth/register.html">Create account</a>
           </div>
-          <p class="fine">Save and Export stay available on an active plan. You can also <a href="https://app.ecotwinai.com">open the sandbox</a> first, or <a href="https://www.youtube.com/@EcoTwinAI" target="_blank" rel="noopener noreferrer">watch a tutorial<span class="sr-only"> (opens in a new tab)</span></a> before you subscribe.</p>
+          <p class="fine">Save and Export need an active membership. You can <a href="https://app.ecotwinai.com/auth/register.html">create an account</a>, <a href="https://app.ecotwinai.com">open the sandbox</a>, or <a href="https://www.youtube.com/@EcoTwinAI" target="_blank" rel="noopener noreferrer">watch the videos<span class="sr-only"> (opens in a new tab)</span></a> first.</p>
         </div>
       </section>
 
-      <section class="section tint-sand" id="questions">
+      <section class="section tint-mint" id="partners">
         <div class="wrap">
           <div data-reveal>
-            <p class="eyebrow">Questions</p>
-            <h2>Plain answers about the company and the sandbox.</h2>
+            <p class="eyebrow">Partners</p>
+            <h2>Teams we work alongside.</h2>
+            <p class="lede">These sites sit next to EcoTwin AI: building operations, 3D assets, and city-scale climate simulation. Open a site to see what each team builds.</p>
           </div>
-          <div class="faq">
-            <article>
-              <h3>What is EcoTwin AI?</h3>
-              <p>EcoTwin AI is a company that builds software for urban design and energy simulation. The work is for architects, planners, and engineers who need more sustainable cities, from early massing to a digital twin that is ready for performance analysis.</p>
-            </article>
-            <article>
-              <h3>What is Eco Digital Twin Sandbox?</h3>
-              <p>Eco Digital Twin Sandbox is the browser app at <a href="https://app.ecotwinai.com">app.ecotwinai.com</a>. It is one workspace for 3D urban modeling, surface and material assignment, map import, and project files. This website explains the company. It is not the editor.</p>
-            </article>
-            <article>
-              <h3>Who is it for?</h3>
-              <p>Architects, urban planners, energy and sustainability consultants, researchers, municipalities, and engineering teams working on buildings and neighborhoods.</p>
-            </article>
-            <article>
-              <h3>What works in the app today?</h3>
-              <p>You can model in 3D, assign surface types and layers, bring buildings in from OpenStreetMap and Overture through Map Bridge, and save or export .CDT, .ecofile, STL, OBJ, GLB, FBX, and GeoJSON. Accounts, sign-in, and Stripe subscriptions are live. Save and Export need an active plan.</p>
-            </article>
-            <article>
-              <h3>Can I run microclimate or building energy simulation now?</h3>
-              <p>Not as a general release. PALM microclimate, EnergyPlus building energy, in-scene results, and scenario comparison are in the stack and rolling out. The Simulation menu is not yet available to every user.</p>
-            </article>
-            <article>
-              <h3>How do I contact EcoTwin AI?</h3>
-              <p>Use the contact form on this page. It asks for your email and a message, and delivers that note to EcoTwin AI. You can also write to <a href="mailto:support@ecotwinai.com">support@ecotwinai.com</a>.</p>
-            </article>
-            <article>
-              <h3>How much does a subscription cost?</h3>
-              <p>Individual plans, in US dollars, are weekly $10, monthly $35, quarterly $100, and yearly $350. Billing happens in the app through Stripe Checkout. This site does not take payment. <a href="https://app.ecotwinai.com/auth/subscribe.html">Subscribe in the app</a>.</p>
-            </article>
-          </div>
+          <ul class="partner-grid">
+            <li data-reveal>
+              <img class="partner-media partner-media-homa" src="images/partner-homa.jpg?v=2" alt="HomaDynamics homepage with a cutaway building and the headline Intelligent HVAC. Smarter Buildings." width="1543" height="824" loading="lazy" decoding="async">
+              <p class="partner-kicker">homadynamics.com</p>
+              <h3>HomaDynamics</h3>
+              <p>AI software on top of an existing building management system. It plans HVAC setpoints against weather and occupancy, flags faults from live signals, and leaves every control action for an operator to approve. The building keeps its current BMS; Homa reads BACnet, Modbus TCP, or MQTT.</p>
+              <a class="partner-link" href="https://homadynamics.com" target="_blank" rel="noopener noreferrer">Visit HomaDynamics<span class="sr-only"> (opens in a new tab)</span></a>
+            </li>
+            <li data-reveal>
+              <img class="partner-media partner-media-zetta" src="images/partner-zetta.jpg?v=2" alt="Zetta 3D homepage with a prompt box and community 3D models, including a boot, telescope, statue, fireplace, and crab." width="1169" height="750" loading="lazy" decoding="async">
+              <p class="partner-kicker">zetta3d.ai</p>
+              <h3>Zetta 3D</h3>
+              <p>An AI 3D engine that turns text and photos into models ready for games and scenes. Generation is only the first step: the same studio rebuilds topology, paints materials, and can rig a character, then export GLB, FBX, OBJ, or STL. The tools also run in Blender, Unity, and Unreal Engine.</p>
+              <a class="partner-link" href="https://zetta3d.ai" target="_blank" rel="noopener noreferrer">Visit Zetta 3D<span class="sr-only"> (opens in a new tab)</span></a>
+            </li>
+            <li data-reveal>
+              <img class="partner-media partner-media-city" src="images/partner-greenleaves.jpg?v=2" alt="CityDigitalTwin projects dashboard with demo sites, heat forecasts, and draft projects." width="1911" height="855" loading="lazy" decoding="async">
+              <p class="partner-kicker">app.greenleaves.app</p>
+              <h3>CityDigitalTwin</h3>
+              <p>Planète GreenLeaves runs CityDigitalTwin, a physics-based model of urban microclimate and thermal comfort. It simulates heat, wind, sun, and building energy for a street, a district, or a whole city, so planners can compare design options before they are built.</p>
+              <a class="partner-link" href="https://app.greenleaves.app/" target="_blank" rel="noopener noreferrer">Open CityDigitalTwin<span class="sr-only"> (opens in a new tab)</span></a>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <section class="section tint-sky" id="contact">
+      <section class="section" id="contact">
         <div class="wrap">
           <div data-reveal>
             <p class="eyebrow">Contact</p>
             <h2>Send us a message.</h2>
-            <p class="lede">Leave your email and a note. We read messages sent from this page at EcoTwin AI.</p>
+            <p class="lede">Ask about membership, the tools, or a tutorial. We read messages sent from this page.</p>
           </div>
           <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
             <input type="hidden" name="access_key" value="2ec212da-6f7d-45b9-97b2-a29366d015d2">
@@ -519,12 +310,13 @@
 
       <section class="close" id="start">
         <div class="wrap">
-          <p class="eyebrow">Open the workspace</p>
-          <h2>Start a block in the browser.</h2>
-          <p class="lede">Model the massing, assign its surfaces, and keep the file ready for the simulations now rolling out.</p>
+          <p class="eyebrow">Membership</p>
+          <h2>Subscribe, create an account, or watch the videos.</h2>
+          <p class="lede">Join to model, assign surfaces, and export. The tutorials show the tools before you start.</p>
           <div class="close-actions">
-            <a class="btn btn-primary" href="https://app.ecotwinai.com">Open Sandbox <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
-            <a class="btn btn-ink" href="https://www.youtube.com/@EcoTwinAI" target="_blank" rel="noopener noreferrer">Watch tutorials<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="btn btn-primary" href="https://app.ecotwinai.com/auth/subscribe.html">Subscribe <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+            <a class="btn btn-ghost" href="https://app.ecotwinai.com/auth/register.html">Create account</a>
+            <a class="btn btn-ghost" href="https://www.youtube.com/@EcoTwinAI" target="_blank" rel="noopener noreferrer">Watch videos<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
         </div>
       </section>
@@ -534,10 +326,14 @@
       <div class="wrap foot-grid">
         <div class="foot-brand">
           <a class="logo" href="#top">
-            <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
-              <path d="M4 19.2 13 14.4 13 23.2 4 28Z" fill="#8d6a45"/>
-              <path d="M13 14.4 23 19.4 23 28.2 13 23.2Z" fill="#c9aa7a"/>
-              <path d="M7 13.2 16 8.2 26 13.6 17 18.6Z" fill="#1c2a32"/>
+            <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="50" r="43.5" fill="none" stroke="#1c733c" stroke-width="6.5"/>
+              <circle cx="35.5" cy="29.5" r="8.6" fill="#1c733c"/>
+              <circle cx="64.5" cy="29.5" r="8.6" fill="#1c733c"/>
+              <path fill="#1c733c" d="M35.5 38.8C27 39.5 23.2 44.5 22.6 52C21.8 62 24.5 72 29.8 80C32.8 84.5 37.5 87.5 43.5 88.8C45.5 86 46.5 81.5 47 76.5C47.8 67.5 47 57 44.5 48.5C42.8 42.5 39.2 39.2 35.5 38.8Z"/>
+              <path fill="#1c733c" d="M64.5 38.8C73 39.5 76.8 44.5 77.4 52C78.2 62 75.5 72 70.2 80C67.2 84.5 62.5 87.5 56.5 88.8C54.5 86 53.5 81.5 53 76.5C52.2 67.5 53 57 55.5 48.5C57.2 42.5 60.8 39.2 64.5 38.8Z"/>
+              <path fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" d="M35.8 45C35.2 56 37 69 40.5 83"/>
+              <path fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" d="M64.2 45C64.8 56 63 69 59.5 83"/>
             </svg>
             <span>EcoTwin <span class="logo-ai">AI</span></span>
           </a>
@@ -557,6 +353,8 @@
           <h2>Company</h2>
           <ul>
             <li><a href="mailto:support@ecotwinai.com">support@ecotwinai.com</a></li>
+            <li><a href="#partners">Partners</a></li>
+            <li><a href="#tools">Tools</a></li>
             <li><a href="privacy.html">Privacy</a></li>
             <li><a href="terms.html">Terms</a></li>
             <li><a href="llms.txt">Site facts</a></li>
@@ -568,6 +366,6 @@
         <span>ecotwinai.com</span>
       </div>
     </footer>
-    <script src="main.js"></script>
+    <script src="main.js?v=turbineOnly"></script>
   </body>
 </html>

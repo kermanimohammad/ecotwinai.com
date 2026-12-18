@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Allow: /favicon.svg
+Allow: /styles.css
+Allow: /main.js
+Allow: /scene.js
+Allow: /images/
+Allow: /models/
 
 Sitemap: https://ecotwinai.com/sitemap.xml

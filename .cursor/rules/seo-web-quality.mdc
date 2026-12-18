@@ -1,0 +1,16 @@
+---
+description: EcoTwin marketing site SEO, UX, and performance rules
+alwaysApply: true
+---
+
+# EcoTwin site quality
+
+Follow `rules.md` for this repository.
+
+- Production domain is `ecotwinai.com`. The product is `app.ecotwinai.com`.
+- Keep unique titles, meta descriptions, and canonicals on every indexable page.
+- Keep Organization schema free of invented street addresses or phone numbers.
+- Keep `robots.txt`, `sitemap.xml`, and `llms.txt` at the site root, with links that match real pages and section IDs.
+- Inner pages need breadcrumbs and BreadcrumbList schema. `404.html` is branded and `noindex`.
+- Load Three.js and the hero model only on the home page, after first paint.
+- Do not claim simulation is fully live for every user. Do not invent customers, metrics, or NAP data.
